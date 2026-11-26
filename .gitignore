@@ -1,0 +1,7 @@
+# Simulator work libraries and output
+/work/
+/build/
+work-obj*.cf
+*.vcd
+*.wlf
+transcript
